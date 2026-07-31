@@ -1,0 +1,13 @@
+---
+layout: post
+title: "Five recent reads"
+date: 2026-07-30 01:00:00
+categories: blog books
+---
+Five more books we've read recently here at Coppices.
+
+- Departure(s) by Julian Barnes
+- So Much Blue by Percival Everett
+- Mother Mary Comes to Me by Arundhati Roy
+- Malone Dies by Beckett
+- Transcription by Ben Lerner

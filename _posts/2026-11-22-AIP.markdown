@@ -1,0 +1,11 @@
+---
+layout: post
+title: "We recommend... the AIP's oral history archive"
+date: 2026-12-17 01:00:00
+categories: blog history physics
+---
+For those with an interest in the history of physics, the American Institute of Physics (AIP) hosts [an archive of thousands of interviews](https://repository.aip.org/node/5540) conducted between the early 1960s and the present.
+
+Among those interviewed are many of the founders of quantum mechanics (including Bohr, Heisenberg, Born, de Broglie, Dirac...) as well as pioneers in condensed matter (Peierls, Mott, Anderson, Bardeen...), particle physics (Feynman, Gell-Mann, Weinberg...), astrophysics/cosmology (Chandrasekhar, Rubin, Peebles...), statistical physics (Wilson, Yang, Kosterlitz...), and so on and so forth. Some of these interviews extend over several sessions and run to hundreds of pages. About 30 new interviews have been uploaded in 2026 alone. In other words, there's more material here than anyone could hope, or want, to read in its entirety. All of this is made more digestible by the [AIP's history newsletters, guides, and online exhibits](https://www.aip.org/history).
+
+Many of the earliest interviews were conducted by Thomas Kuhn, the famous philosopher/historian of science. Apparently he found it a [frustrating, disappointing business](https://www.aip.org/history/potters-kuhn-oral-history) trying to reconstruct scientific history from the patchy memories of its heroes. Maybe you'll have better luck than he did!
